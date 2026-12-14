@@ -1,0 +1,9 @@
+{
+  "request": { "method": "GET", "urlPath": "/quality/batches" },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "bodyFileName": "quality-batches.json",
+    "transformerParameters": { "disableBodyFileTemplating": true }
+  }
+}
